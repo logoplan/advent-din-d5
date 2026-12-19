@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Кто спрятал «Динь»? День 5</title>
+<title>Тайна притихшего леса День 5</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -242,7 +242,7 @@ function shell(){
 function go(i){ stopAll(); cur=i; shell(); screens[cur].enter(); }
 function start(){
   stopAll(); cur=0;
-  app.innerHTML='<div class="start"><img class="din" style="width:110px;margin-bottom:-6px" src="'+I("din_happy")+'" alt="Динь"><h1>Кто спрятал «Динь»?</h1><div class="sub">День 5. Кто говорит в дупле?</div>'+
+  app.innerHTML='<div class="start"><img class="din" style="width:110px;margin-bottom:-6px" src="'+I("din_happy")+'" alt="Динь"><h1>Тайна притихшего леса</h1><div class="sub">День 5. Кто говорит в дупле?</div>'+
   '<div class="plan"><b>План дня</b><ol><li>Задание 1: развитие интонационной стороны речи</li><li>Задание 2: развитие речевого дыхания</li><li>Задание 3: развитие слухового гнозиса, логического мышления</li></ol></div>'+
   '<div class="note">Включите звук и освободите немного места. Говорим обычной громкостью и мягко. Выбирайте уровень по речи ребёнка, а не только по возрасту.</div>'+
   LEVELS.map(function(l,i){return '<button class="btn pri lvlbtn" data-l="'+i+'"><span>'+l.t+'<small>'+l.s+'</small></span><span>›</span></button>';}).join("")+
